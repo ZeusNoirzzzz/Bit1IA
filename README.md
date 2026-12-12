@@ -5,13 +5,13 @@
 <h1 align="center">SooFye</h1>
 
 <p align="center">
-  Reproductor de música <b>gratis</b> para <b>PC</b> y <b>Android</b>: letras al compás, videoclips, descargas para escuchar sin internet y Jam para escuchar en grupo.
+  Reproductor de música <b>gratis</b> para <b>PC</b> y <b>Android</b>: letras al compás, videoclips, descargas para escuchar sin internet y Fiesta para escuchar en grupo, también entre PC y Android.
 </p>
 
 <p align="center">
-  <a href="https://github.com/ZeusNoirzzzz/Bit1IA/releases/download/android-2.0.0-beta.12/SooFye-android-ebba022.apk"><img src="img/descargar-android.svg" width="320" alt="Descargar SooFye para Android"></a>
+  <a href="https://github.com/ZeusNoirzzzz/Bit1IA/releases/download/android-2.0.0-beta.13/SooFye-android-0218fe7.apk"><img src="img/descargar-android.svg" width="320" alt="Descargar SooFye para Android"></a>
   <br>
-  <a href="https://github.com/ZeusNoirzzzz/Bit1IA/releases/download/pc-0.1.10/SooFye-win-x64.zip"><img src="img/descargar-pc.svg" width="320" alt="Descargar SooFye para PC"></a>
+  <a href="https://github.com/ZeusNoirzzzz/Bit1IA/releases/download/pc-0.1.11/SooFye-win-x64.zip"><img src="img/descargar-pc.svg" width="320" alt="Descargar SooFye para PC"></a>
 </p>
 
 <p align="center">
@@ -23,22 +23,22 @@
 
 | Para | Versión | Archivo |
 |---|---|---|
-| Android 12 o más reciente | 2.0.0-beta.12 (prueba) | [SooFye-android-ebba022.apk](https://github.com/ZeusNoirzzzz/Bit1IA/releases/download/android-2.0.0-beta.12/SooFye-android-ebba022.apk) (30 MB) |
-| PC con Windows 10 u 11 (64 bits) | 0.1.10 | [SooFye-win-x64.zip](https://github.com/ZeusNoirzzzz/Bit1IA/releases/download/pc-0.1.10/SooFye-win-x64.zip) (246 MB) |
+| Android 12 o más reciente | 2.0.0-beta.13 (prueba) | [SooFye-android-0218fe7.apk](https://github.com/ZeusNoirzzzz/Bit1IA/releases/download/android-2.0.0-beta.13/SooFye-android-0218fe7.apk) (30 MB) |
+| PC con Windows 10 u 11 (64 bits) | 0.1.11 | [SooFye-win-x64.zip](https://github.com/ZeusNoirzzzz/Bit1IA/releases/download/pc-0.1.11/SooFye-win-x64.zip) (246 MB) |
 
 Todas las versiones están en [Versiones](https://github.com/ZeusNoirzzzz/Bit1IA/releases).
 
 ## Cómo instalar en Android
 
 1. Desde tu teléfono, toca **Descargar para Android**. Si el navegador avisa que el archivo puede ser dañino, elige descargarlo de todos modos.
-2. Cuando termine, toca **Abrir** en el aviso de descarga, o busca `SooFye-android-ebba022.apk` en Descargas.
+2. Cuando termine, toca **Abrir** en el aviso de descarga, o busca `SooFye-android-0218fe7.apk` en Descargas.
 3. Si Android dice que no puede instalar aplicaciones de esa fuente, toca **Configuración** (o **Ajustes**), activa el permiso para instalar desde ahí y regresa.
 4. Toca **Instalar**. Si aparece un aviso de Play Protect, deja que analice SooFye y continúa. Si ya tenías SooFye, se actualiza sin borrar tus datos.
 5. SooFye aparece en tu teléfono con un ícono de vidrio.
 
 Si Android dice que no se pudo instalar o que no es compatible, tu teléfono no puede usar esta versión: necesita Android 12 o más reciente y procesador de 64 bits.
 
-Ningún antivirus de VirusTotal marca el archivo (0 de 67).
+Ningún antivirus de VirusTotal marca el archivo.
 
 ## Cómo instalar en PC
 
@@ -55,6 +55,13 @@ Si algo falla:
 - **Aparece un aviso de Control inteligente de aplicaciones, sin botón para continuar:** esa computadora no deja abrir programas sin firma digital. Por ahora SooFye para PC no abre ahí.
 
 ## Novedades
+
+### Android 2.0.0-beta.13 y PC 0.1.11
+
+- «Jam» ahora se llama **Fiesta** en PC y en Android.
+- La Fiesta funciona entre PC y Android: el código de 6 letras sirve desde cualquier red, seas anfitrión o invitado.
+- Cola compartida: todos la ven y cualquiera puede añadir canciones, ponerlas a continuación, quitarlas o reordenarlas. Quien crea la Fiesta la maneja.
+- La invitación lleva el código y el enlace para descargar SooFye. Antes, en Android, el enlace abría una página con texto técnico y no unía a nadie. Ahora puedes pegar el mensaje completo en el cuadro del código.
 
 ### Android 2.0.0-beta.12
 
@@ -80,24 +87,26 @@ Si algo falla:
 - **[Orchard](https://github.com/SFG5453/Orchard)**, de SFG545 y Julian-FF2000: es la base de SooFye para Android y el motor de música de SooFye para PC.
 - **yt-dlp**: las descargas para escuchar sin internet en PC.
 - **[LRCLIB](https://lrclib.net)**: las letras al compás.
-- **[cloudflared](https://github.com/cloudflare/cloudflared)**, de Cloudflare: el Jam fuera de tu Wi‑Fi en PC.
+- **[cloudflared](https://github.com/cloudflare/cloudflared)**, de Cloudflare: la Fiesta fuera de tu Wi‑Fi desde el navegador, en PC.
 - **[Electron](https://www.electronjs.org)**: la base de SooFye para PC.
 - **Claude Code**, de Anthropic: asistente de programación con IA.
 
 ## Verificar las descargas
 
-- **Android 2.0.0-beta.12**, `SooFye-android-ebba022.apk`:
-  - SHA-256: `feea628e1311d651a06888c7e80ee99a9c326731e408aa3ae47388e64ad278c3`
+- **Android 2.0.0-beta.13**, `SooFye-android-0218fe7.apk`:
+  - SHA-256: `5b1c20fd8e5ff177f9316efae5bdd761804dcf615f2779a4fa869c55fa77c305`
   - Certificado de firma (SHA-256): `A0:70:73:03:70:F1:AB:14:16:C3:A3:08:1A:3F:88:9C:7D:2C:49:AA:8F:03:2A:C1:A0:5B:98:AF:AF:9A:3D:7B`
-  - [Análisis en VirusTotal](https://www.virustotal.com/gui/file/feea628e1311d651a06888c7e80ee99a9c326731e408aa3ae47388e64ad278c3): ningún antivirus lo marca (0 de 67).
-- **PC 0.1.10**, `SooFye-win-x64.zip`: SHA-256 `2756bc3582ec7edfb4c1917af8a963b570bfd7fe3ad93c3a771b89c8b29e3139`.
+  - [Análisis en VirusTotal](https://www.virustotal.com/gui/file/5b1c20fd8e5ff177f9316efae5bdd761804dcf615f2779a4fa869c55fa77c305): ningún antivirus lo marca.
+- **PC 0.1.11**, `SooFye-win-x64.zip`: SHA-256 `708f334b2665e63bab28c5da61c26b5a0131c69a07997ec9a2a390199eed8726`.
 
 ## Licencias
 
 SooFye para Android y el motor de música que trae SooFye para PC son versiones modificadas de [Orchard](https://github.com/SFG5453/Orchard), de SFG545 y Julian-FF2000. Tienen licencia GNU AGPL-3.0-or-later, y partes del motor de mezcla de Orchard usan la licencia PolyForm Shield 1.0.0.
 
 Cada descarga trae al lado un ZIP con su código fuente exacto:
-- `SooFye-android-ebba022-codigo.zip` para Android.
+- `SooFye-android-0218fe7-codigo.zip` para Android.
 - `soofye-motor-3-codigo.zip` para el motor de PC.
 
 SooFye para PC también incluye cloudflared, de Cloudflare (Apache-2.0); su licencia va dentro del ZIP.
+
+Las Fiestas entre equipos usan el servicio público de salas de Orchard (`party.sfg545.dev`).
